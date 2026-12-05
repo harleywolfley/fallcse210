@@ -1,0 +1,4 @@
+class Female : MathBase
+{
+    
+}
